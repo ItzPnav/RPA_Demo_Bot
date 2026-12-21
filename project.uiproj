@@ -1,0 +1,6 @@
+{
+  "Name": "Send_Email_Test_1",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
